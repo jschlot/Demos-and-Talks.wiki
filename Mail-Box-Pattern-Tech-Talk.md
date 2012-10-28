@@ -14,6 +14,8 @@ This is the JSON from the mail ID = 1:
 
 [http://learn.knockoutjs.com/mail?mailID=1](http://learn.knockoutjs.com/mail?mailID=1)
 
+_**Note:** the code samples below are pseudo-code, so they depict generic MVVM approaches. They follow the examples above closely, but I've taken steps to try to make this tech talk a bit more generic. _
+
 ## Instant UI switching & refreshing
 
 When information is requested, or whenever the state of the data has changed, the UI instantly is updated without a page load. SPAs are so fast because they do not require another browser refresh to backend servers. This is usually accomplished by having Javascript manage the DOM. Whenever a different UI element (screen, page, etc) is requested, the current HTML DOM is updated by Javascript; removing a portion of a node, and then replacing it, creating, looping, updating DOM elements.
@@ -337,7 +339,8 @@ The View is set up like this:
 </table>
 ````
 
-Oooh, what's that `href` binding? Any HTML attribute can be bound; this means class names, styles, etc.
+Oooh, what's that `href` binding? Any HTML attribute can be bound; this means class names, styles, etc. You can even extend the base features of these libraries to create your own custom bindings like this.
+
 Another neat feature: the `with` binding turns on and off the given node depending on if there is data in that observable.
 
 It's rendered to Source like this:
