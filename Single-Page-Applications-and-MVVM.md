@@ -1,6 +1,6 @@
 All the rage these days, due to the popularity of this design pattern (iPhones, `droids, Facebook, Google), the demand for creation of Single Page Applications is rising. The front-end developer community is also buzzed for a new flavor of web app, where the front end is responsive, robust, and clean; but most importantly, puts the control of the application into our hands like never before.
 
-These are some of the common characteristics of modern SPAs:
+## These are some of the common characteristics of modern SPAs
 
 ### Instant UI switching & refreshing
 
@@ -35,7 +35,7 @@ Then, when the time comes to "load" this into the UI, you get the element by it'
 <strong>Hello World</strong>
 </code>
 
-### How to merge the data layer with the UI
+## How to merge the data layer with the UI
 
 On page load, data can be retrieved, cached, and server-refreshed in the background. You can send data to the back-end on browser events. You can use local JSON data if the information isn't bound to the server. In either case, the Javascript frameworks will merge this data's view into your micro-templates, marrying the content to the display programmatically.
 
