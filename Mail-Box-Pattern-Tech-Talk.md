@@ -1,5 +1,9 @@
 All the rage these days, due to the popularity of this design pattern (iPhones, 'droids, Facebook, Google), the demand for creation of Single Page Applications is rising. The front-end developer community is also buzzed for a new flavor of web app, where the front end is responsive, robust, and clean; but most importantly, puts the control of the application into our hands like never before.
 
+I am going to walk you through the Mail Box pattern, which is useful for navigating nested data sets, while only loading the details as they are demanded. Here's an example of this design UX pattern, using KnockoutJS:
+
+[http://learn.knockoutjs.com/WebmailExampleStandalone.html](http://learn.knockoutjs.com/WebmailExampleStandalone.html)
+
 ## Instant UI switching & refreshing
 
 When information is requested, or whenever the state of the data has changed, the UI instantly is updated without a page load. SPAs are so fast because they do not require another browser refresh to backend servers. This is usually accomplished by having Javascript manage the DOM. Whenever a different UI element (screen, page, etc) is requested, the current HTML DOM is updated by Javascript; removing a portion of a node, and then replacing it, creating, looping, updating DOM elements.
