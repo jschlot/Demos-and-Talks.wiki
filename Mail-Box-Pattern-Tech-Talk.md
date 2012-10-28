@@ -159,7 +159,7 @@ The View Model contains the conceptual understanding of the data used, and how i
 
 ````
 var viewModel = some.observable({
-    name: model.first-name + " " + model.last-name,
+    name: model.first-name + " " + model.last-name
 });
 ````
 
@@ -182,3 +182,85 @@ var viewModel = some.observable({
 .. which looks something like this to the user:
 
 `Welcome Jack Schlotthauer`
+
+Now that we've got that out of the way, let's discuss how the Mail Box Pattern is achieved using MVVM.
+
+# The Mail Box Pattern
+
+The Mail Box Pattern is based on the model of modern email readers. The UI pattern is as follows:
+
+* Email Folders
+    * Email Subject List
+        * Actual Email Message
+
+For many client-side reporting screens, the data represented can be characterized easily in this pattern:
+
+* Category
+    * Summary
+        * Detail View
+
+# How to make the Mail Box Pattern work
+
+Using MVVM, we create the views as standard HTML. These views are:
+
+* The Folder List
+* The Summary View
+* the Detail View
+
+We then use AJAX to request and receive data from the server, on successful retrieval, the data is sent to the ViewModel where the update triggers a UI refresh. 
+
+The API call returns something like this:
+
+````
+[
+    { 
+        "folderID": "inbox",
+        "folderLabel": "My Inbox"
+    },
+    { 
+        "folderID": "sent",
+        "folderLabel": "Sent Messages"
+    },
+    { 
+        "folderID": "trash",
+        "folderLabel": "Trash"
+    }
+]
+````
+
+The ViewModel sends this data to the View, which displays it as a UL:
+
+````
+
+var ajaxData = mockGetAjax();
+
+var viewModel = some.observable({
+    folders: ajaxData
+});
+````
+
+The View is set up like this:
+
+````
+<ul data-bind="foreach: folders">
+    <li data-bind="text: folderLabel"></li>
+</ul>
+````
+
+````
+<ul>
+    <li>My Inbox</li>
+    <li>Sent Messages</li>
+    <li>Trash</li>
+</ul>
+````
+
+<ul>
+    <li>My Inbox</li>
+    <li>Sent Messages</li>
+    <li>Trash</li>
+</ul>
+
+Which can be styled into a CSS vertical or horizontal menu.
+
+
