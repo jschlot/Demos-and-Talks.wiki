@@ -1,8 +1,18 @@
 All the rage these days, due to the popularity of this design pattern (iPhones, 'droids, Facebook, Google), the demand for creation of Single Page Applications is rising. The front-end developer community is also buzzed for a new flavor of web app, where the front end is responsive, robust, and clean; but most importantly, puts the control of the application into our hands like never before.
 
-I am going to walk you through the Mail Box pattern, which is useful for navigating nested data sets, while only loading the details as they are demanded. Here's an example of this design UX pattern, using KnockoutJS:
+I am going to walk you through the Mail Box pattern, which is useful for navigating nested data sets, while only loading the details as they are demanded. 
+
+Here's an example of this design UX pattern, using KnockoutJS:
 
 [http://learn.knockoutjs.com/WebmailExampleStandalone.html](http://learn.knockoutjs.com/WebmailExampleStandalone.html)
+
+This is the JSON from the folder "Inbox":
+
+[http://learn.knockoutjs.com/mail?folder=Inbox](http://learn.knockoutjs.com/mail?folder=Inbox)
+
+This is the JSON from the mail ID = 1:
+
+[http://learn.knockoutjs.com/mail?mailID=1](http://learn.knockoutjs.com/mail?mailID=1)
 
 ## Instant UI switching & refreshing
 
