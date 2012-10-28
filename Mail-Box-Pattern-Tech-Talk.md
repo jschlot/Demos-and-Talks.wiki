@@ -204,10 +204,12 @@ For many client-side reporting screens, the data represented can be characterize
 Using MVVM, we create the views as standard HTML. These views are:
 
 * The Folder List
-* The Summary View
+* The Summary List
 * the Detail View
 
 We then use AJAX to request and receive data from the server, on successful retrieval, the data is sent to the ViewModel where the update triggers a UI refresh. 
+
+### The Folder List
 
 The API call returns something like this:
 
@@ -231,7 +233,6 @@ The API call returns something like this:
 The ViewModel sends this data to the View, which displays it as a UL:
 
 ````
-
 var ajaxData = mockGetAjax();
 
 var viewModel = some.observable({
@@ -262,5 +263,9 @@ The View is set up like this:
 </ul>
 
 Which can be styled into a CSS vertical or horizontal menu.
+
+### The Summary List
+
+### The Detail View
 
 
