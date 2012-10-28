@@ -28,7 +28,7 @@ In order to refresh our UIs, fill them with data, and change the web page state 
 
 When we have potentially many different data-points associated within our DOM, it can get messy real fast when updating. The frameworks out there handle this elegantly, by tracking the data-binding's dependencies automatically. This is done in MVVM with an Observable Object; an object which is subscribed to, which, when changed, causes a javascript event to fire off, which bubbles up and is sent to for a refresh on anything that is connected by the `data-bind` attribute.
 
-## Micro-Templating
+## Bonus: Micro-Templating
 
 UIs can be created with pure DOM manipulation, firing off individual JS calls, but this is expensive. A new technique exists to use hidden nodes, toggling on/off CSS display attributes. This approach isn't that great when you are trying to manage multi-screened applications, however, as these usually are done much cleaner by clearing a node, then replacing it; when used this way, showing and hiding fails once you replace the preloaded divs.
 
