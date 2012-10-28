@@ -163,6 +163,8 @@ var model = {
 
 In this example, after the value of "last-name", there is a trailing comma; this blows up in Internet Explorer, as well as throws errors when parsing through JS-Lint.
 
+**Note:** I've seen a lot of code authors leave key values unquoted, and this works fine in browsers and in javascript libraries, but JSON `string` types should be quoted as a rule of style.
+
 ## The View
 
 The View is our HTML5 structure, aka the Document Object Model (DOM). The markup structure contains our data, and semantically holds our structure. It should be formatted using the least amount of garbage HTML; clean and lean. HTML5 allows us to use the HTML attribute `data-bind`, which is how the ViewModel able to merge the data from the View and the Model. Whenever this happens, it is said that the data-binding was declarative - that is, you declare it's binding from the HTML node, and if it matches what you've outlined in the ViewModel, it will be fetched and automatically refresh, all dependencies tracked and cascading.
