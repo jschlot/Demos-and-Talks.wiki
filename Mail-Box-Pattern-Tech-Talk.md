@@ -14,7 +14,7 @@ This is the JSON from the mail ID = 1:
 
 [http://learn.knockoutjs.com/mail?mailID=1](http://learn.knockoutjs.com/mail?mailID=1)
 
-**Note:** _The code samples below are pseudo-code, so they depict generic MVVM approaches. They follow the examples above closely, but I've taken steps to try to make this tech talk a bit more generic. _
+**Note:** The code samples below are pseudo-code, so they depict generic MVVM approaches. They follow the examples above closely, but I've taken steps to try to make this tech talk a bit more generic.
 
 ## Instant UI switching & refreshing
 
