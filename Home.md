@@ -1,6 +1,4 @@
-# Welcome to my Demos wiki!
-
-## In-Depth Discussions:
+# In-Depth Articles:
 
 [Mailbox Pattern Tech Talk](/jschlot/Demos/wiki/Mail-Box-Pattern-Tech-Talk)
 
