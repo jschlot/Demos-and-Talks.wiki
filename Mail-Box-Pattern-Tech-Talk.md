@@ -233,10 +233,8 @@ The API call returns something like this:
 The ViewModel sends this data to the View, which displays it as a UL:
 
 ````
-var foldersList = getFoldersFromAjax();
-
 var viewModel = some.observable({
-    folders: foldersList,
+    folders: getFoldersFromAjax(),
     getSubjectList: function(
         this.set("subjects", getSubjectsFromAjax(this.folder));
     )
@@ -372,6 +370,9 @@ And, un-styled, it looks like this:
 This can be styled into a datagrid with sorting, paging, etc as per your widget library.
 
 ### The Detail View
+
+The detail view follows the similar patterns from above; We'll add in a call for the actual message to an API, and create a template which is used to go navigate the detail view, a back button, and any subsequent menu items with their own associated views. This can all be done with either micro-templates or just use the declarative `with` data-binding.
+
 
 ## Suggested MVVM frameworks
 
