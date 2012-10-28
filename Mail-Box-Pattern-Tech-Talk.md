@@ -16,6 +16,8 @@ This is the JSON from the mail ID = 1:
 
 **Note:** The code samples below are pseudo-code, so they depict generic MVVM approaches. They follow the examples above closely, but I've taken steps to try to make this tech talk a bit more generic.
 
+**Single page apps have these characteristics:**
+
 ## Instant UI switching & refreshing
 
 When information is requested, or whenever the state of the data has changed, the UI instantly is updated without a page load. SPAs are so fast because they do not require another browser refresh to backend servers. This is usually accomplished by having Javascript manage the DOM. Whenever a different UI element (screen, page, etc) is requested, the current HTML DOM is updated by Javascript; removing a portion of a node, and then replacing it, creating, looping, updating DOM elements.
