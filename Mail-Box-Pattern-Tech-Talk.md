@@ -1,20 +1,16 @@
-# How the Mail Box Pattern Solves data tables
-
-## Single Page Applications
-
 All the rage these days, due to the popularity of this design pattern (iPhones, 'droids, Facebook, Google), the demand for creation of Single Page Applications is rising. The front-end developer community is also buzzed for a new flavor of web app, where the front end is responsive, robust, and clean; but most importantly, puts the control of the application into our hands like never before.
 
-### Instant UI switching & refreshing
+## Instant UI switching & refreshing
 
 When information is requested, or whenever the state of the data has changed, the UI instantly is updated without a page load. SPAs are so fast because they do not require another browser refresh to backend servers. This is usually accomplished by having Javascript manage the DOM. Whenever a different UI element (screen, page, etc) is requested, the current HTML DOM is updated by Javascript; removing a portion of a node, and then replacing it, creating, looping, updating DOM elements.
 
-### Data Binding and Dependency Tracking
+## Data Binding and Dependency Tracking
 
 In order to refresh our UIs, fill them with data, and change the web page state efficiently, these new frameworks are using javascript to bind the underlaying data layer to DOM nodes using HTML 5's ability to add in custom attributes to any given node. In this case, we use the standard `data-bind` attribute, then fill this value with JSON which javascript uses to decide what to do with the given node.
 
 When we have potentially many different data-points associated within our DOM, it can get messy real fast when updating. The frameworks out there handle this elegantly, by tracking the data-binding's dependencies automatically. This is done in MVVm with an Observable Object; an object which is subscribed to, which, when changed, causes a javascript event to fire off, which bubbles up and is sent to for a refresh on anything that is connected by the `data-bind` attribute.
 
-### Micro-Templating
+## Micro-Templating
 
 UIs can be created with pure DOM manipulation, firing off individual JS calls, but this is expensive. A new technique exists to use hidden nodes, toggling on/off CSS display attributes. This approach isn't that great when you are trying to manage multi-screened applications, however, as these usually are done much cleaner by clearing a node, then replacing it; when used this way, showing and hiding fails once you replace the preloaded divs.
 
@@ -37,7 +33,7 @@ Then, when the time comes to "load" this into the UI, you get the element by it'
 <strong>Hello World</strong>
 </code>
 
-## How to merge the data layer with the UI
+# How to merge the data layer with the UI
 
 On page load, data can be retrieved, cached, and server-refreshed in the background. You can send data to the back-end on browser events. You can use local JSON data if the information isn't bound to the server. In either case, the Javascript frameworks will merge this data's view into your micro-templates, marrying the content to the display programmatically.
 
@@ -93,15 +89,94 @@ The Micro-template from before would now look like this:
 
 When you use data-bind in this fashion, you are "declaratively binding" data from the **ViewModel** to elements in the **View**. Note the use of `foreach` as a binding key, to indicate to loop through the users array, and then inside this loop, we are binding the output through the `text` binding.
 
-### MVVM ( Model + View + ViewModel )
+# MVVM ( Model + View + ViewModel )
 
 With the MVVM design pattern, we have cleanly created connections between the Model and the View using the ViewModel, as shown above. These bindings provide instant UI refreshing, are able to be nested contexts, you can loop through data, you can effect the attributes of the DOM itself programmatically. 
 
-**The Model**
+## The Model
 
-Your data is represented as JSON objects. These objects follow the key/value string/array/hash pattern.....
+Your data is represented as JSON objects. These objects follow the key/value string/array/hash pattern. Also note, keys are quoted as well as string values, but number values are not.
 
-**The View**
+````
+var model = {
+	"key": "value",
+	"array": [0,1,2,3],
+	"hash": {
+		"number": 123
+		"string": "hello world",
+		"date": "2012/10/27",
+		"date-time": "2012/10/27 23:01:24"
+		"array": [
+			"a", "b", "c", "d"
+		],
+		"hash": {
+			"etc": "and so on"
+		},
+		"array-of-hashes": [
+			{
+				"etc": "and so on"
+			},
+			{
+				"etc": "and so on"
+			}
+		]
+	}
+};
+````
+
+1. In a given node (level), do not mix types:
+
+````
+var model = {
+	3,
+	"array": [0,1,2,3],
+	"noodle"
+};
+````
+In the above example, we have a number type, an array type, and a string type inside of a hash type. This mixing is technically valid JSON, but it's garbage to parse.
 
 
-**The ViewModel**
+2. Do not leave trailing commas inside of a node:
+
+````
+var model = {
+	"first-name": "jack",
+	"last-name": "schlotthauer",
+};
+````
+
+In this example, after the value of "last-name", there is a trailing comma; this blows up in Internet Explorer, as well as throws errors when parsing through JS-Lint.
+
+## The View
+
+The View is our HTML5 structure, aka the Document Object Model (DOM). The markup structure contains our data, and semantically holds our structure. It should be formatted using the least amount of garbage HTML; clean and lean. HTML5 allows us to use the HTML attribute `data-bind`, which is how the ViewModel able to merge the data from the View and the Model.
+
+## The View Model
+
+The View Model contains the conceptual understanding of the data used, and how it's displayed. Here's an example of a ViewModel:
+
+````
+var viewModel = some.observable({
+    name: model.first-name + " " + model.last-name,
+});
+````
+
+... which will be implemented as:
+
+````
+<div id="view">
+    Welcome <span data-bind="text: name"></span>
+</div>
+````
+
+... which turns into this in the DOM:
+
+````
+<div id="view">
+    Welcome <span data-bind="text: name">Jack Schlotthauer</span>
+</div>
+````
+
+.. which looks something like this to the user:
+
+`Welcome Jack Schlotthauer`
