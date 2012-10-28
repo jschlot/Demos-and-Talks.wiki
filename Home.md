@@ -5,7 +5,10 @@
 [Mailbox Pattern Tech Talk](/jschlot/Demos/wiki/Mail-Box-Pattern-Tech-Talk)
 
 
-## I Love these tools:
+## Web Building Frameworks:
+
+**jQuery** - javascript framework
+[http://jquery.com/](http://jquery.com/)
 
 **sammyJS** - Location hash routing
 [http://sammyjs.org/](http://sammyjs.org/)
@@ -19,8 +22,7 @@
 **Foundation** - GUI Scaffold
 [http://foundation.zurb.com/](http://foundation.zurb.com/)
 
-**jQuery** - javascript framework
-[http://jquery.com/](http://jquery.com/)
+## Cool mockup/documentation tools
 
 **Gist** - Beautiful code snippets
 [https://gist.github.com/](https://gist.github.com/)
@@ -28,8 +30,13 @@
 **Placeholder** - Beautiful, easy FPO graphics
 [http://placehold.it/](http://placehold.it/)
 
+**SpritePad** - create CSS sprites fast
+[http://spritepad.wearekiss.com/](http://spritepad.wearekiss.com/)
+
 **jsFiddle** - try out, share and test your code
 [http://jsfiddle.net/](http://jsfiddle.net/)
+
+## Format, Test, and prepare your code for production
 
 **Free Formatter** - formats, validates, and minifies
 [http://www.freeformatter.com/](http://www.freeformatter.com/)
@@ -42,6 +49,3 @@
 
 **CSS Lint** - check your CSS too
 [http://csslint.net/](http://csslint.net/)
-
-**SpritePad** - create CSS sprites fast
-[http://spritepad.wearekiss.com/](http://spritepad.wearekiss.com/)
