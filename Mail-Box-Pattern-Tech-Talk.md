@@ -405,3 +405,10 @@ I love this UI kit, it has widgets, ui sugar, and a solid data layer and MVVM ma
 This great library is just a MVVM core. No frills, but super powerful.
 
 [KnockoutJS](http://knockoutjs.com/)
+
+### Sammy.js
+This lightweight library handles the location hash routing (fixes the back button)
+
+[http://sammyjs.org/](http://sammyjs.org/)
+
+
