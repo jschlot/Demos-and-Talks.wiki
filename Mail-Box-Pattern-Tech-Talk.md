@@ -215,6 +215,14 @@ For many client-side reporting screens, the data represented can be characterize
     * Summary
         * Detail View
 
+For project management app screens, you can easily adapt this model:
+
+* Project
+    * Job
+        * Subtask
+
+... and so on
+
 # How to make the Mail Box Pattern work
 
 Using MVVM, we create the views as standard HTML. These views are:
