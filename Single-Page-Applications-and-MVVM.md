@@ -79,7 +79,7 @@ The Micro-template from before would now look like this:
                 <th>First Name</th>
             </tr>
         </thead>
-        <tbody data-bind="with: users">
+        <tbody data-bind="foreach: users">
             <tr>
                 <td data-bind="text: id></td>
                 <td data-bind="text: first-name"></td>
@@ -97,9 +97,9 @@ With the MVVM design pattern, we have cleanly created connections between the Mo
 
 **The Model**
 
-Your data is represented as JSON objects. These objects follow the key/value string/array/hash pattern.
+Your data is represented as JSON objects. These objects follow the key/value string/array/hash pattern.....
 
-** The View **
+**The View**
 
 
-** The ViewModel **
+**The ViewModel**
