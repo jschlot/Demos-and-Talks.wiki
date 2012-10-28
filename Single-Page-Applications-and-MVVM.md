@@ -89,7 +89,7 @@ The Micro-template from before would now look like this:
 </script>
 ````
 
-When you use data-bind in this fashion, you are "declaratively binding" data from the **ViewModel** to elements in the **View**.
+When you use data-bind in this fashion, you are "declaratively binding" data from the **ViewModel** to elements in the **View**. Note the use of `foreach` as a binding key, to indicate to loop through the users array, and then inside this loop, we are binding the output through the `text` binding.
 
 ### MVVM ( Model + View + ViewModel )
 
