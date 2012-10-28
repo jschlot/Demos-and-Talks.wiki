@@ -373,6 +373,10 @@ This can be styled into a datagrid with sorting, paging, etc as per your widget 
 
 The detail view follows the similar patterns from above; We'll add in a call for the actual message to an API, and create a template which is used to go navigate the detail view, a back button, and any subsequent menu items with their own associated views. This can all be done with either micro-templates or just use the declarative `with` data-binding.
 
+### Next Steps
+
+From here, you could add in paging, hash-ref routing (to un-break the back button), and of course, CSS styling to make your pages look great.
+
 
 ## Suggested MVVM frameworks
 
