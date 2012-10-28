@@ -268,3 +268,11 @@ Which can be styled into a CSS vertical or horizontal menu.
 
 ### The Detail View
 
+## Wrapping it up
+
+### Showing and Hiding elements
+
+### Adding Pagination
+
+
+
