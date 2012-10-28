@@ -236,15 +236,20 @@ The ViewModel sends this data to the View, which displays it as a UL:
 var foldersList = getFoldersFromAjax();
 
 var viewModel = some.observable({
-    folders: foldersList
+    folders: foldersList,
+    getSubjectList: function(
+        this.set("subjects", getSubjectsFromAjax(this.folder));
+    )
 });
 ````
+
+`getSubjectList` is a method of the viewModel, which sets the subject observable.
 
 The View is set up like this:
 
 ````
 <ul data-bind="foreach: folders">
-    <li data-bind="text: folderLabel"></li>
+    <li data-bind="text: folderLabel, click="getSubjectList"></li>
 </ul>
 ````
 
@@ -311,7 +316,7 @@ The View is set up like this:
         </tr>
     </tbody>
     <tbody data-bind="foreach: subject">
-        <tr>
+        <tr data-bind="click: getEmail">
             <td data-bind="text: subject"></td>
             <td><a data-bind="href: { mailto: from.address }"><span data-bind="text: from.name"></span></a></td>
             <td data-bind="text: sent-date"></td>
@@ -321,7 +326,7 @@ The View is set up like this:
 ````
 
 Oooh, what's that `href` binding? Any HTML attribute can be bound; this means class names, styles, etc.
-
+Another neat feature: the `with` binding turns on and off the given node depending on if there is data in that observable.
 
 It's rendered to Source like this:
 
