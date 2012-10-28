@@ -1,10 +1,8 @@
 # In-Depth Articles:
 
-[Mailbox Pattern Tech Talk](/jschlot/Demos/wiki/Mail-Box-Pattern-Tech-Talk)
+* [Mailbox Pattern Tech Talk](/jschlot/Demos/wiki/Mail-Box-Pattern-Tech-Talk)
 
 # My current tech stack
-
-It evolves over time, currently these are the components to my web application framework"
 
 ## Web Building Frameworks:
 
