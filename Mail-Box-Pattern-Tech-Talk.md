@@ -140,7 +140,7 @@ var model = {
 };
 ````
 
-1. In a given node (level), do not mix types:
+### In a given node (level), do not mix types:
 
 ````
 var model = {
@@ -152,7 +152,7 @@ var model = {
 In the above example, we have a number type, an array type, and a string type inside of a hash type. This mixing is technically valid JSON, but it's garbage to parse.
 
 
-2. Do not leave trailing commas inside of a node:
+### Do not leave trailing commas inside of a node:
 
 ````
 var model = {
