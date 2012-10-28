@@ -2,7 +2,9 @@
 
 * [Mailbox Pattern Tech Talk](/jschlot/Demos/wiki/Mail-Box-Pattern-Tech-Talk)
 
-# My current tech stack
+
+
+
 
 ## Web Building Frameworks:
 
