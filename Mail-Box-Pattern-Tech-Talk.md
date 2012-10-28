@@ -16,7 +16,7 @@ This is the JSON from the mail ID = 1:
 
 **Note:** The code samples below are pseudo-code, so they depict generic MVVM approaches. They follow the examples above closely, but I've taken steps to try to make this tech talk a bit more generic.
 
-**Single page apps have these characteristics:**
+# Single page apps have these characteristics:
 
 ## Instant UI switching & refreshing
 
