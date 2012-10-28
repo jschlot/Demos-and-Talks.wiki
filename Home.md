@@ -7,41 +7,41 @@
 
 ## I Love these tools:
 
-sammyJS - Location hash routing
+**sammyJS** - Location hash routing
 [http://sammyjs.org/](http://sammyjs.org/)
 
-knockoutJS - MVVM framework
+**knockoutJS** - MVVM framework
 [http://knockoutjs.com/](http://knockoutjs.com/)
 
-kendoUI - Awesome UI widgets
+**kendoUI** - Awesome UI widgets
 [http://www.kendoui.com/](http://www.kendoui.com/)
 
-Foundation - GUI Scaffold
+**Foundation** - GUI Scaffold
 [http://foundation.zurb.com/](http://foundation.zurb.com/)
 
-jQuery - javascript framework
+**jQuery** - javascript framework
 [http://jquery.com/](http://jquery.com/)
 
-Gist - Beautiful code snippets
+**Gist** - Beautiful code snippets
 [https://gist.github.com/](https://gist.github.com/)
 
-Placeholder - Beautiful, easy FPO graphics
+**Placeholder** - Beautiful, easy FPO graphics
 [http://placehold.it/](http://placehold.it/)
 
-jsFiddle - try out, share and test your code
+**jsFiddle** - try out, share and test your code
 [http://jsfiddle.net/](http://jsfiddle.net/)
 
-Free Formatter - formats, validates, and minifies
+**Free Formatter** - formats, validates, and minifies
 [http://www.freeformatter.com/](http://www.freeformatter.com/)
 
-QUnit - test your jQuery code
+**QUnit** - test your jQuery code
 [http://qunitjs.com/](http://qunitjs.com/)
 
-JS Lint - check your JS before you `$ git commit`
+**JS Lint** - check your JS before you `$ git commit`
 [http://www.jslint.com/](http://www.jslint.com/)
 
-CSS Lint - check your CSS too
+**CSS Lint** - check your CSS too
 [http://csslint.net/](http://csslint.net/)
 
-SpritePad - create CSS sprites fast
+**SpritePad** - create CSS sprites fast
 [http://spritepad.wearekiss.com/](http://spritepad.wearekiss.com/)
