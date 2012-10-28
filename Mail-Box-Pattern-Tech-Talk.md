@@ -248,6 +248,8 @@ The View is set up like this:
 </ul>
 ````
 
+It's rendered to Source like this:
+
 ````
 <ul>
     <li>My Inbox</li>
@@ -255,6 +257,8 @@ The View is set up like this:
     <li>Trash</li>
 </ul>
 ````
+
+And, un-styled, it looks like this:
 
 <ul>
     <li>My Inbox</li>
@@ -266,13 +270,114 @@ Which can be styled into a CSS vertical or horizontal menu.
 
 ### The Summary List
 
+The API call returns something like this:
+
+````
+[
+    { 
+        "folderID": "trash",
+        "subject": "Hello from Fresno",
+        "from": {
+            "name": "Jack Schlotthauer",
+            "address": "jack.schlotthauer@someaddress.com"
+        },
+        "sent-date": "2012/10/02 12:14:00",
+    },
+    ... more rows
+]
+````
+
+We can now update our ViewModel thus:
+
+````
+var viewModel = some.observable({
+    folders: some.observable(getFoldersFromAjax()),
+    subjects: some.observable(),
+    getSubjectList: function(
+        this.set("subjects", getSubjectsFromAjax(this.folder));
+    )
+});
+````
+
+The View is set up like this:
+
+````
+<table data-bind="with: subjects">
+    <thead>
+        <tr>
+            <th>Subject</th>
+            <th>Full Name</th>
+            <th>Sent Date</th>
+        </tr>
+    </tbody>
+    <tbody data-bind="foreach: subject">
+        <tr>
+            <td data-bind="text: subject"></td>
+            <td><a data-bind="href: { mailto: from.address }"><span data-bind="text: from.name"></span></a></td>
+            <td data-bind="text: sent-date"></td>
+        </tr>
+    </tbody>
+</table>
+````
+
+Oooh, what's that `href` binding? Any HTML attribute can be bound; this means class names, styles, etc.
+
+
+It's rendered to Source like this:
+
+````
+<table>
+    <thead>
+        <tr>
+            <th>Subject</th>
+            <th>Full Name</th>
+            <th>Sent Date</th>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td>Hello from Fresno</td>
+            <td><a href="mailto:jack.schlotthauer@someaddress.com"><span>Jack Schlotthauer</span></a></td>
+            <td>2012/10/02</td>
+        </tr>
+    </tbody>
+    ... more subjects
+</table>
+````
+
+And, un-styled, it looks like this:
+
+<table>
+    <thead>
+        <tr>
+            <th>Subject</th>
+            <th>Full Name</th>
+            <th>Sent Date</th>
+        </tr>
+    </tbody>
+    <tbody>
+        <tr>
+            <td>Hello from Fresno</td>
+            <td><a href="mailto:jack.schlotthauer@someaddress.com"><span>Jack Schlotthauer</span></a></td>
+            <td>2012/10/02</td>
+        </tr>
+    </tbody>
+</table>
+
+This can be styled into a datagrid with sorting, paging, etc as per your widget library.
+
 ### The Detail View
 
-## Wrapping it up
+## Suggested MVVM frameworks
 
-### Showing and Hiding elements
+There are a rise of packages that attempt to solve this problem - some use MVVM, some use MVP, or other flavors of MVC architecture. When you go to choose, pick something lightweight, powerful, and with great online help.
 
-### Adding Pagination
+### KendoUI
+I love this UI kit, it has widgets, ui sugar, and a solid data layer and MVVM manager. The documentation is great, and in addition to a great looking UI, it's clean, responsive, and easy to manage.
 
+[KendoUI](www.kendoui.com)
 
+### KnockoutJS
+This great library is just a MVVM core. No frills, but super powerful.
 
+[KnockoutJS](http://knockoutjs.com/)
