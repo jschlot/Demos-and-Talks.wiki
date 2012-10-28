@@ -24,6 +24,8 @@ Micro-templating uses script tags in a clever way -- by setting the type attribu
 </script>
 ````
 
+This code represents what you will be displaying to the browser, known also as the **View**.
+
 Browsers do not grok the `type="text/html"` so they will not display this content in the browser.
 This allows you to create even sophisticated markup which is independent of the rendered DOM.
 
@@ -33,7 +35,7 @@ Then, when the time comes to "load" this into the UI, you get the element by it'
 <strong>Hello World</strong>
 </code>
 
-### JSON Data is saved under the radar
+### How to merge the data layer with the UI
 
 On page load, data can be retrieved, cached, and server-refreshed in the background. You can send data to the back-end on browser events. You can use local JSON data if the information isn't bound to the server. In either case, the Javascript frameworks will merge this data's view into your micro-templates, marrying the content to the display programmatically.
 
@@ -46,6 +48,8 @@ var users = [
 ... more rows ...
 ];
 ````
+
+This data is represented in JSON, using standard formatting. This data is your **Model**.
 
 This could be merged with an HTML table to render
 
@@ -85,8 +89,17 @@ The Micro-template from before would now look like this:
 </script>
 ````
 
+When you use data-bind in this fashion, you are "declaratively binding" data from the **ViewModel** to elements in the **View**.
+
+### MVVM ( Model + View + ViewModel )
+
+With the MVVM design pattern, we have cleanly created connections between the Model and the View using the ViewModel, as shown above. These bindings provide instant UI refreshing, are able to be nested contexts, you can loop through data, you can effect the attributes of the DOM itself programmatically. 
+
+**The Model**
+
+Your data is represented as JSON objects. These objects follow the key/value string/array/hash pattern.
+
+** The View **
 
 
-
-### Back/forward buttons work
-### Layout resizes as you change the viewport
+** The ViewModel **
