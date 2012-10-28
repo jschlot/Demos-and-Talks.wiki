@@ -1,6 +1,8 @@
-All the rage these days, due to the popularity of this design pattern (iPhones, `droids, Facebook, Google), the demand for creation of Single Page Applications is rising. The front-end developer community is also buzzed for a new flavor of web app, where the front end is responsive, robust, and clean; but most importantly, puts the control of the application into our hands like never before.
+# How the Mail Box Pattern Solves data tables
 
-## These are some of the common characteristics of modern SPAs
+## Single Page Applications
+
+All the rage these days, due to the popularity of this design pattern (iPhones, 'droids, Facebook, Google), the demand for creation of Single Page Applications is rising. The front-end developer community is also buzzed for a new flavor of web app, where the front end is responsive, robust, and clean; but most importantly, puts the control of the application into our hands like never before.
 
 ### Instant UI switching & refreshing
 
