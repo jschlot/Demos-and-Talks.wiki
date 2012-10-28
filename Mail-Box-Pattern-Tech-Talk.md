@@ -233,10 +233,10 @@ The API call returns something like this:
 The ViewModel sends this data to the View, which displays it as a UL:
 
 ````
-var ajaxData = mockGetAjax();
+var foldersList = getFoldersFromAjax();
 
 var viewModel = some.observable({
-    folders: ajaxData
+    folders: foldersList
 });
 ````
 
@@ -267,5 +267,4 @@ Which can be styled into a CSS vertical or horizontal menu.
 ### The Summary List
 
 ### The Detail View
-
 
