@@ -24,7 +24,7 @@ When information is requested, or whenever the state of the data has changed, th
 
 In order to refresh our UIs, fill them with data, and change the web page state efficiently, these new frameworks are using javascript to bind the underlaying data layer to DOM nodes using HTML 5's ability to add in custom attributes to any given node. In this case, we use the standard `data-bind` attribute, then fill this value with JSON which javascript uses to decide what to do with the given node.
 
-When we have potentially many different data-points associated within our DOM, it can get messy real fast when updating. The frameworks out there handle this elegantly, by tracking the data-binding's dependencies automatically. This is done in MVVm with an Observable Object; an object which is subscribed to, which, when changed, causes a javascript event to fire off, which bubbles up and is sent to for a refresh on anything that is connected by the `data-bind` attribute.
+When we have potentially many different data-points associated within our DOM, it can get messy real fast when updating. The frameworks out there handle this elegantly, by tracking the data-binding's dependencies automatically. This is done in MVVM with an Observable Object; an object which is subscribed to, which, when changed, causes a javascript event to fire off, which bubbles up and is sent to for a refresh on anything that is connected by the `data-bind` attribute.
 
 ## Micro-Templating
 
