@@ -411,6 +411,11 @@ From here, you could add in paging, hash-ref routing (to un-break the back butto
 
 There are a rise of packages that attempt to solve this problem - some use MVVM, some use MVP, or other flavors of MVC architecture. When you go to choose, pick something lightweight, powerful, and with great online help.
 
+### AngularJS
+This is my currently go-to framework, I love it's power and flexibility.
+
+[AngularJS](https://angularjs.org/)
+
 ### KendoUI
 I love this UI kit, it has widgets, ui sugar, and a solid data layer and MVVM manager. The documentation is great, and in addition to a great looking UI, it's clean, responsive, and easy to manage.
 
@@ -425,5 +430,4 @@ This great library is just a MVVM core. No frills, but super powerful.
 This lightweight library handles the location hash routing (fixes the back button)
 
 [http://sammyjs.org/](http://sammyjs.org/)
-
 
